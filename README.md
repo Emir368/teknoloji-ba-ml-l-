@@ -1,1 +1,1 @@
-# teknoloji-ba-ml-l-
+# teknoloji-bagımlılıgı analatan bir kod
